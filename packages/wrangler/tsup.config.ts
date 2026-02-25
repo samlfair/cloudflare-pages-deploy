@@ -76,7 +76,7 @@ export default defineConfig((options) => [
 	{
 		treeshake: true,
 		keepNames: true,
-		entry: ["src/cli.ts"],
+		entry: ["src/create.ts"],
 		platform: "node",
 		format: "cjs",
 		dts: true,

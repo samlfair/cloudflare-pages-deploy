@@ -1,42 +1,27 @@
 {
-	"name": "wrangler",
-	"version": "4.68.1",
-	"description": "Command-line interface for all things Cloudflare Workers",
+	"name": "cloudflare-deploy-pages",
+	"version": "0.0.1",
+	"description": "Cloudflare Pages deploy logic extracted from the official Cloudflare CLI, wrangler.",
 	"keywords": [
 		"wrangler",
 		"cloudflare",
 		"workers",
 		"cloudflare workers",
-		"edge",
-		"compute",
-		"serverless",
-		"serverless application",
-		"serverless module",
-		"wasm",
-		"web",
-		"assembly",
-		"webassembly",
-		"rust",
-		"emscripten",
-		"typescript",
-		"graphql",
-		"router",
-		"http",
-		"cli"
+		"static"
 	],
-	"homepage": "https://github.com/cloudflare/workers-sdk#readme",
+	"homepage": "https://github.com/samlfair/cloudflare-pages-deploy#readme",
 	"bugs": {
-		"url": "https://github.com/cloudflare/workers-sdk/issues"
+		"url": "https://github.com/samlfair/cloudflare-pages-deploy/issues"
 	},
 	"repository": {
 		"type": "git",
-		"url": "https://github.com/cloudflare/workers-sdk.git",
+		"url": "https://github.com/samlfair/cloudflare-pages-deploy.git",
 		"directory": "packages/wrangler"
 	},
 	"license": "MIT OR Apache-2.0",
-	"author": "wrangler@cloudflare.com",
-	"main": "wrangler-dist/cli.js",
-	"types": "wrangler-dist/cli.d.ts",
+	"author": "@samlfair",
+	"main": "wrangler-dist/create.js",
+	"types": "wrangler-dist/create.d.ts",
 	"bin": {
 		"wrangler": "./bin/wrangler.js",
 		"wrangler2": "./bin/wrangler.js"
